@@ -1,0 +1,45 @@
+body{
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  justify-content: center;
+  margin: 0;
+  background: white;
+}
+
+.header{
+  text-align: center;
+  background: rgb(11, 11, 67);
+  color: white;
+  padding: 1rem;
+}
+
+.header nav a{
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.header nav a:hover {
+color: #0a54d5;
+}
+
+.section{
+  text-align: center;
+  color: black;
+  padding: 0 10px;
+  margin: 20px;
+  flex-wrap: wrap;
+  border-radius: 8px;
+}
+
+.post{
+  border: 1px solid #ddd;
+  margin: auto;
+   padding: 10px;
+   border-radius: 5px;
+}
+
+.footer{
+  text-align: center;
+  background-color: rgb(11, 11, 67);
+  color: white;
+}
